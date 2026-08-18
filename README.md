@@ -26,8 +26,6 @@ Website: https://www.saucedemo.com/
 
 ## 🧪 Testing Types
 
-The following testing techniques are covered in this project:
-
 * Functional Testing
 * UI Testing
 * Smoke Testing
@@ -97,15 +95,13 @@ The following testing techniques are covered in this project:
 
 The following QA documents are included in this repository:
 
-```text
-Test Plan
-Test Scenarios
-Test Cases
-Bug Reports
-Test Execution Report
-Test Summary Report
-Screenshots
-```
+* Test Plan
+* Test Scenarios
+* Test Cases
+* Bug Reports
+* Test Execution Report
+* Test Summary Report
+* Screenshots
 
 ---
 
@@ -126,7 +122,7 @@ Screenshots
 
 ## 🐞 Bug Reporting
 
-Identified defects are documented with the following information:
+Identified defects are documented with:
 
 * Bug ID
 * Bug Title
@@ -141,7 +137,7 @@ Identified defects are documented with the following information:
 * Screenshot
 * Bug Status
 
-Example:
+### Example
 
 ```text
 Bug ID: BUG-001
@@ -155,26 +151,24 @@ Status: Open
 
 ## 🛠️ Tools Used
 
-* **Web Browser:** Google Chrome
-* **Test Case Management:** Microsoft Excel / Google Sheets
-* **Bug Tracking:** Excel / Jira
-* **Documentation:** Markdown
-* **Version Control:** Git
-* **Repository:** GitHub
-* **Developer Tools:** Chrome DevTools
+* Google Chrome
+* Microsoft Excel / Google Sheets
+* Jira
+* Git
+* GitHub
+* Chrome DevTools
 
 ---
 
 ## 💻 Test Environment
 
-| Environment      | Details                      |
-| ---------------- | ---------------------------- |
-| Application      | SauceDemo                    |
-| Browser          | Google Chrome                |
-| Operating System | Windows                      |
-| Testing Type     | Manual                       |
-| Device           | Desktop                      |
-| Version          | Latest available web version |
+| Environment      | Details        |
+| ---------------- | -------------- |
+| Application      | SauceDemo      |
+| Browser          | Google Chrome  |
+| Operating System | Windows        |
+| Testing Type     | Manual Testing |
+| Device           | Desktop        |
 
 ---
 
@@ -214,8 +208,6 @@ ecommerce-manual-testing-project/
 
 ## 🔄 Testing Process
 
-The following testing process was followed:
-
 ```text
 Requirement Analysis
         ↓
@@ -242,41 +234,20 @@ Test Summary Report
 
 ## ✅ Expected Learning Outcomes
 
-Through this project, I gained practical experience in:
+This project demonstrates practical experience in:
 
 * Understanding web application functionality
-* Writing professional test cases
+* Writing test cases
 * Executing manual test cases
 * Identifying functional and UI defects
 * Creating bug reports
 * Understanding severity and priority
 * Performing regression testing
 * Preparing QA documentation
-* Using GitHub for maintaining testing artifacts
-
----
-
-## 👨‍💻 Author
-
-**Rushikesh Shirsat**
-
-Full Stack Developer | Manual Testing Enthusiast
-
-### Skills
-
-* JavaScript
-* React.js
-* Node.js
-* MongoDB
-* REST APIs
-* AWS
-* Manual Testing
-* Functional Testing
-* Regression Testing
-* Git & GitHub
+* Using GitHub to manage testing artifacts
 
 ---
 
 ## 📌 Disclaimer
 
-This project is created for **educational and portfolio purposes** to demonstrate manual testing skills and QA documentation practices.
+This project is created for **educational and portfolio purposes** to demonstrate manual testing and QA documentation practices.
